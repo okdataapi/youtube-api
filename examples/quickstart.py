@@ -10,7 +10,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-URL = "https://api.okdata.online/v1/youtube/videos/search"
+URL = "https://api.okdata.online/v1/youtube/search/videos"
 PARAMS = {"query": "claude code tutorial"}
 
 
