@@ -2,7 +2,7 @@
 
 **YouTube data API · YouTube video search · YouTube comments · YouTube transcripts with timestamps · YouTube channel videos and posts.**
 
-Examples for the [okdata](https://okdata.online/?src=gh-youtube-api) YouTube API: 15 live endpoints behind one API key, pay per call from $0.0025. No YouTube login, no cookies and no browser, so there is no account to get blocked.
+Examples for the [okdata](https://okdata.online/?src=gh-youtube-api) YouTube API: 19 live endpoints behind one API key, pay per call from $0.0025. No YouTube login, no cookies and no browser, so there is no account to get blocked.
 
 [Sign up free ($0.20 of trial credit)](https://okdata.online/signup/?src=gh-youtube-api) · [All YouTube endpoints](https://okdata.online/apis/youtube/?src=gh-youtube-api) · [Use it from Claude, Cursor or any MCP client](https://okdata.online/mcp/?src=gh-youtube-api)
 
@@ -25,6 +25,10 @@ Examples for the [okdata](https://okdata.online/?src=gh-youtube-api) YouTube API
 | [YouTube playlist videos](https://okdata.online/apis/youtube/playlists/videos/list/?src=gh-youtube-api) | The videos in a public playlist, in playlist order: title, channel, cover, length, views (rounded) and roughly when each was published ("3 months ago"). | $0.0025 a call | `GET /v1/youtube/playlists/videos/list` |
 | [YouTube related videos](https://okdata.online/apis/youtube/videos/related/list/?src=gh-youtube-api) | The videos YouTube recommends next to one video, about 20 a page: title, channel, cover, length, views (rounded) and roughly when each was published. | $0.0025 a call | `GET /v1/youtube/videos/related/list` |
 | [YouTube search suggestions](https://okdata.online/apis/youtube/suggestions/list/?src=gh-youtube-api) | What YouTube's search box suggests for a keyword, about 14 in its order, for keyword and title ideas. No heat number is shown. | $0.0025 a call | `GET /v1/youtube/suggestions/list` |
+| [YouTube channel live streams](https://okdata.online/apis/youtube/channels/lives/list/?src=gh-youtube-api) | A channel's live streams, those on air now and past ones, by channel ID or handle, newest, most viewed or oldest first: title, views, cover and roughly when it streamed (YouTube says "Streamed 2 days ago"). A stream on air (ext.live_now) shows no time or views yet. | $0.0025 a call | `GET /v1/youtube/list/channel_lives` |
+| [YouTube channel post comments](https://okdata.online/apis/youtube/posts/comments/list/?src=gh-youtube-api) | The comments on a channel post (once a Community post), by post ID or link, about 20 a page: text, commenter (handle, avatar), likes, reply count and roughly when it was posted (YouTube says "4 days ago", kept in ext.published_text). | $0.0025 a call | `GET /v1/youtube/list/post_comments` |
+| [YouTube channel post comment replies](https://okdata.online/apis/youtube/posts/comments/replies/list/?src=gh-youtube-api) | The replies under one comment on a channel post, about 10 a page, by the post and comment IDs (post_id and id, as the post's comment list gives them) or the comment link: text, who replied (handle, avatar), likes and roughly when (YouTube says "4 days ago", kept in ext.published_text). | $0.0025 a call | `GET /v1/youtube/list/post_comment_replies` |
+| [YouTube recommended Shorts](https://okdata.online/apis/youtube/shorts/recommended/list/?src=gh-youtube-api) | The Shorts YouTube recommends to a visitor who is not signed in, a page at a time (the first page is often short): title, channel, length and cover. The feed shows no posting time. | $0.0025 a call | `GET /v1/youtube/list/recommended_shorts` |
 
 ## Quick start
 
@@ -83,7 +87,7 @@ Then ask in plain words, for example "YouTube video search: claude code tutorial
 
 **YouTube 数据 API · YouTube 视频搜索 · YouTube 评论采集 · YouTube 字幕 · YouTube 频道视频。**
 
-okdata 的YouTube接口示例：15 个接口在线可用，一个 API Key 调用，按次计费（$0.0025 起），不用登录平台账号、不用 Cookie。中文文档：https://okdata.online/zh/apis/youtube/?src=gh-youtube-api · 注册：https://okdata.online/zh/signup/?src=gh-youtube-api · 接入 AI（MCP）：https://okdata.online/zh/mcp/?src=gh-youtube-api
+okdata 的YouTube接口示例：19 个接口在线可用，一个 API Key 调用，按次计费（$0.0025 起），不用登录平台账号、不用 Cookie。中文文档：https://okdata.online/zh/apis/youtube/?src=gh-youtube-api · 注册：https://okdata.online/zh/signup/?src=gh-youtube-api · 接入 AI（MCP）：https://okdata.online/zh/mcp/?src=gh-youtube-api
 
 ## License
 
